@@ -35,3 +35,10 @@
   links:
     - label: github
       url: https://github.com/actionschnitzel/naughty-schnitzel-extension
+- name: UZDeckQt
+  icon: /assets/images/icons/logo_uzdeckqt.png
+  screenshot: /assets/images/projects/uzdeckqt-screenshot.png
+  description: "Qt-Frontend für UZDoom, optimiert für den Steam-Deck-Spielmodus."
+  links:
+    - label: github
+      url: https://github.com/actionschnitzel/UZDeckQt
