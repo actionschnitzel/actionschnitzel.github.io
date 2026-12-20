@@ -7,20 +7,6 @@
       url: https://guideos.de
     - label: github
       url: https://github.com/GuideOS
-- name: PiGro - Just Click it!
-  icon: /assets/images/icons/logo_pigro.png
-  screenshot: /assets/images/projects/pigro-screenshot.png
-  description: "Grafische Oberfläche für fast alle Einstellungen eines Raspberry Pi: Monitoring, Updates, Autostarts, Übertakten, Desktop-Wechsel und mehr. Läuft auf Raspberry Pi OS, Ubuntu, MX Linux u. a."
-  links:
-    - label: github
-      url: https://github.com/actionschnitzel/PiGro-Aid-
-- name: NuDebi
-  icon: /assets/images/icons/logo_nedebi.png
-  screenshot: /assets/images/projects/nudebi-screenshot.png
-  description: "gDebi-artige GTK4-Anwendung zum Prüfen und Installieren lokaler .deb-Pakete — mit Paketinfos, Abhängigkeitsanzeige und Dateimanager-Integration."
-  links:
-    - label: github
-      url: https://github.com/actionschnitzel/nudebi
 - name: ActionGrooveNC
   icon: /assets/images/icons/actiongroove.svg
   screenshot: /assets/images/projects/nextgroove-screenshot.png
@@ -28,6 +14,15 @@
   links:
     - label: github
       url: https://github.com/actionschnitzel/nextgroove
+- name: Actionschnitzel 4 Icy Tower
+  icon: /assets/images/icons/logo_pigro.png
+  screenshot: /assets/images/projects/icy-schnitzel.jpeg
+  description: "Steam Worshop inhalt für das Spiel Icy Tower"
+  links:
+    - label: Icy Tower on Steam
+      url: https://store.steampowered.com/app/3014860/Icy_Tower/
+    - label: Worshop-Inhalt
+      url: https://steamcommunity.com/sharedfiles/filedetails/?id=3859768076
 - name: Naughty Schnitzel Extension
   icon: /assets/images/icons/logo_naughty.svg
   screenshot: /assets/images/projects/naughty-screenshot.png
@@ -42,3 +37,17 @@
   links:
     - label: github
       url: https://github.com/actionschnitzel/UZDeckQt
+- name: PiGro - Just Click it!
+  icon: /assets/images/icons/logo_pigro.png
+  screenshot: /assets/images/projects/pigro-screenshot.png
+  description: "Grafische Oberfläche für fast alle Einstellungen eines Raspberry Pi: Monitoring, Updates, Autostarts, Übertakten, Desktop-Wechsel und mehr. Läuft auf Raspberry Pi OS, Ubuntu, MX Linux u. a."
+  links:
+    - label: github
+      url: https://github.com/actionschnitzel/PiGro-Aid-
+- name: NuDebi
+  icon: /assets/images/icons/logo_nedebi.png
+  screenshot: /assets/images/projects/nudebi-screenshot.png
+  description: "gDebi-artige GTK4-Anwendung zum Prüfen und Installieren lokaler .deb-Pakete — mit Paketinfos, Abhängigkeitsanzeige und Dateimanager-Integration."
+  links:
+    - label: github
+      url: https://github.com/actionschnitzel/nudebi
